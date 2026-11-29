@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Try booking, check-in and check-out in a demo that keeps its records in this browser.">
+<title>Hotel Reservations</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="shell"><a href="/">Project Hub</a></div></header>
+<main class="shell"><section class="intro"><h1>Hotel Reservations</h1><p>Try booking, check-in and check-out in a demo that keeps its records in this browser.</p></section>
+
+<section class="panel"><h2>New booking</h2><form id="booking-form"><div class="fields">
+<label>Guest name<input id="guest" maxlength="80" placeholder="Demo Guest" required></label>
+<label>Room type<select id="room"><option>Single</option><option>Double</option><option>Twin</option><option>Family</option></select></label>
+<label>Check-in<input id="arrival" type="date" required></label><label>Check-out<input id="departure" type="date" required></label>
+</div><button type="submit">Add booking</button><button id="sample" class="secondary" type="button">Use fictional guest</button></form><output id="status" role="status"></output></section>
+<section class="panel"><h2>Bookings</h2><div id="bookings"></div></section>
+
+<footer><a href="https://github.com/Heyiamrajz/hotel_reservation_system">Project on GitHub</a></footer></main>
+
+<script src="app.js" defer></script>

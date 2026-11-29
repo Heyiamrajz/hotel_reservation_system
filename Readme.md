@@ -1,4 +1,3 @@
-
 # hotel_reservation_system
 This is a simple Hotel Reservation System built using Python. It helps manage room bookings, check-ins, check-outs, and cancellations. The system saves booking data to a file and loads it when the program starts.
 
@@ -34,3 +33,7 @@ This is a simple Hotel Reservation System built using Python. It helps manage ro
 1. Ensure all files are in the same directory.
 2. Run the main program:
    python hotel_reservation_system.py
+
+## Browser demo
+
+[Open the browser app](https://heyiamrajz.github.io/hotel_reservation_system/). The demo uses separate browser data.
