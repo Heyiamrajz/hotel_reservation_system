@@ -37,3 +37,9 @@ This is a simple Hotel Reservation System built using Python. It helps manage ro
 ## Browser demo
 
 [Open the browser app](https://heyiamrajz.github.io/hotel_reservation_system/). The demo uses separate browser data.
+
+## Tests
+
+```bash
+python -m unittest discover -s tests
+```
